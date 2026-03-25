@@ -18,21 +18,6 @@ const Main_ServicesECommerce= () => {
 
 <Hero_Services_Ecommerce/>
 
-<div style={{background:"white"}}>
-<Features/>
- <Integrated/>
-
-<Visiblity/>
-
-<BlogCard/>
-
-
-
-
-<Contact/>
-
-
-</div>
 
 
 
